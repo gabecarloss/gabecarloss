@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Autora">
+<style>
+.card{animation:in .7s ease-out 0.12s both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.t{font:600 20px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.d{font:400 13.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
+.v{font:500 11px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#8b949e;letter-spacing:.5px}
+.tag{font:500 11.5px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#c9d1d9}
+.pulse{animation:p 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes p{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:0;transform:scale(2.6)}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1" spreadMethod="repeat"><stop offset="0" stop-color="#1f6feb"/><stop offset=".5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#1f6feb"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+
+<clipPath id="c"><rect x=".5" y=".5" width="419" height="199" rx="14"/></clipPath></defs>
+<g class="card">
+<rect x=".5" y=".5" width="419" height="199" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="420" height="3" fill="url(#g)" clip-path="url(#c)"/>
+<text x="24" y="44" class="t">Autora</text>
+<circle cx="346" cy="38" r="4" fill="#2dd4bf"/><circle cx="346" cy="38" r="4" fill="#2dd4bf" class="pulse"/>
+<text x="356" y="42" class="v">private</text>
+<text y="80" class="d"><tspan x="24" dy="0">Desktop app where an AI agent per social</tspan><tspan x="24" dy="19">profile turns a video library into short-form</tspan><tspan x="24" dy="19">edits and learns from each post&#x27;s metrics.</tspan></text>
+<g transform="translate(24.0,158)"><rect width="82.1" height="22" rx="11" fill="none" stroke="#30363d"/><text x="41.0" y="15" text-anchor="middle" class="tag">AI agents</text></g><g transform="translate(114.1,158)"><rect width="54.5" height="22" rx="11" fill="none" stroke="#30363d"/><text x="27.2" y="15" text-anchor="middle" class="tag">video</text></g><g transform="translate(176.6,158)"><rect width="102.8" height="22" rx="11" fill="none" stroke="#30363d"/><text x="51.4" y="15" text-anchor="middle" class="tag">metrics loop</text></g>
+</g></svg>
