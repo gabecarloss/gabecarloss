@@ -1,47 +1,45 @@
 <div align="center">
 
-## Gabriel Carlos
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1f6feb,100:2dd4bf&text=Gabriel%20Carlos&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&section=header" width="100%" alt="Gabriel Carlos"/>
 
-Full-stack developer
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=Big+systems+or+small+fixes.;If+a+problem+keeps+coming+back%2C+I+want+it+gone." alt="Big systems or small fixes. If a problem keeps coming back, I want it gone."/>
 
 </div>
 
-I build software that real businesses run on, from the database to the PC on site and the TV on the wall.
+### 🧭 How I work
 
-### What I've built
+- I build systems that run whole businesses, from the database to the hardware on site
+- I like the small stuff too: the repetitive task, the bug everyone works around, the 20-line script that saves someone an hour a day
+- I ship in small steps, back them with tests, and keep watching after launch
 
-**QuadraSystem**: Not a CRUD booking app: a multi-tenant SaaS that runs the whole business, with booking, WhatsApp, payments, invoicing, cash register, stock and on-site hardware. 46 modules, 33 workers, 10+ integrations.
+### 🚀 Featured work
 
-- **Instant replays (end to end):** press a button on the court and get the clip on your phone and on the venue's TV. Edge agent on Linux and Windows, FFmpeg, live cameras, an Android TV app in Kotlin, fleet OTA updates with rollback
-- **Customer portal:** mobile-first redesign, cancel and reschedule, packages, loyalty card, team invites and Google sign-in
-- **Back office:** permissions per role and per person, finance reconciliation, anti-fraud cash register, stock ledger, time-based promotions, customer dedup and merge
-- **WhatsApp:** concurrency-safe booking flow, AI date parsing, waitlist with overbooking, multi-tenant isolation, team inbox with human handoff
-- **Operations:** admin console with fleet monitoring, incident alerts, unified logs, support tickets and 2FA, plus an AI sales agent on WhatsApp
-- **Quality:** idempotent migrations with a CI drift guard, 450+ test files, and a full UX audit with Playwright (135 findings) fixed in stages
+<p align="center">
+<img src="assets/quadrasystem.svg" width="49%" alt="QuadraSystem: runs sports venues end to end"/>
+<img src="assets/autora.svg" width="49%" alt="Autora: AI agents that turn a video library into short-form edits"/>
+<a href="https://github.com/gabecarloss/SkillsHub"><img src="assets/skillshub.svg" width="49%" alt="SkillsHub: agent skills for coding agents"/></a>
+<a href="https://github.com/gabecarloss/fraude-paysim"><img src="assets/fraude-paysim.svg" width="49%" alt="fraude-paysim: fraud detection with scikit-learn"/></a>
+</p>
 
-### Other projects
+### 🔧 Small fixes
 
-**Autora** <sub>(private)</sub>: a desktop app where an AI agent per social media profile turns a video library into original short-form edits and learns from each post's metrics. Python, FastAPI, Claude API, FFmpeg, React.
+| Problem | Fix |
+|---|---|
+| GTA III DE saves stuck with every pedestrian hostile | **[liberty-city-ceasefire](https://github.com/gabecarloss/liberty-city-ceasefire)** patches the running game's memory so it re-signs the save. No progress lost |
+| Dead Island DE dropped the 2011 crosshair | **[DIDE-classic-2011-crosshair](https://github.com/gabecarloss/DIDE-classic-2011-crosshair)** brings it back with one HUD file |
 
-**[fraude-paysim](https://github.com/gabecarloss/fraude-paysim)**: fraud detection on PaySim with eight scikit-learn pipelines and a FastAPI demo.
+### 🛠️ Toolbox
 
-**Airflow + Kafka pipeline** <sub>(private)</sub>: Parquet files land in S3 and are streamed to Kafka, with delivery confirmed.
+<table>
+<tr><td><b>Product</b></td><td><img src="https://skillicons.dev/icons?i=ts,react,kotlin,androidstudio" height="32" alt="TypeScript, React, Kotlin, Android Studio"/></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,prisma" height="32" alt="Node.js, Python, FastAPI, Prisma"/></td></tr>
+<tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,redis,kafka,supabase" height="32" alt="PostgreSQL, Redis, Kafka, Supabase"/></td></tr>
+<tr><td><b>Infra</b></td><td><img src="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,linux" height="32" alt="Docker, GitHub Actions, Cloudflare, Linux"/></td></tr>
+</table>
 
-**[liberty-city-ceasefire](https://github.com/gabecarloss/liberty-city-ceasefire)**: fixes broken GTA III DE saves by patching the running game's memory, so the game re-signs the save.
+### 🗂️ More projects
 
-**[ExpoHotel](https://github.com/gabecarloss/ExpoHotel)**: a hotel booking app with React Native, Supabase and Stripe.
+- **[ExpoHotel](https://github.com/gabecarloss/ExpoHotel)**: hotel booking app with Supabase auth and Stripe payments
+- **[airflow-grupo17](https://github.com/gabecarloss/airflow-grupo17)**: Airflow DAG that picks up Parquet files from S3 and streams each row to Kafka
 
-### Stack
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ts,nodejs,react,postgres,prisma,redis,kotlin,cs,py,java,fastapi,kafka,docker,githubactions,cloudflare,linux,claude&perline=17" height="40" alt="TypeScript, Node.js, React Native, PostgreSQL, Prisma, Redis, Kotlin, C#, Python, Java, FastAPI, Kafka, Docker, GitHub Actions, Cloudflare, Linux, Claude"/>
-
-- **Languages:** TypeScript, JavaScript, Python, Kotlin, C#, Java, SQL, Bash, PowerShell
-- **Frontend and mobile:** React, React Native, Expo Router, Vite, Zustand, TanStack Query, React Hook Form, Zod, Android TV, HTML/CSS
-- **Backend:** Node.js, Express, FastAPI, Pydantic, Joi, Socket.IO, BullMQ, REST APIs, webhooks
-- **Data and ML:** PostgreSQL, Prisma, Redis, SQLite, Supabase, Apache Airflow, Kafka, PyArrow/Parquet, scikit-learn, Jupyter
-- **Video:** FFmpeg, Bunny Stream, TUS, Media Source Extensions
-- **Infra:** Docker, Docker Swarm, GitHub Actions, Cloudflare R2, Linux, Windows services, WSL2, Dev Containers
-- **Testing and monitoring:** Jest, Vitest, pytest, Playwright, Sentry, Winston
-- **Integrations:** WhatsApp (Evolution API, Meta Cloud), OpenAI API, Claude API, Google sign-in, Mercado Pago, Pagar.me, Stripe, AWS SES
-- **AI tooling:** Claude Code, MCP, subagents, skills, hooks
-- **Tools:** Git, GitHub CLI, VS Code, Postman
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:1f6feb,100:2dd4bf&section=footer" width="100%" alt=""/>
